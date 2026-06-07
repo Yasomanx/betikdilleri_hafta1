@@ -1,0 +1,10 @@
+import random as random
+
+Zar = random.randint(1,6)
+print(f"Zar Değeri {Zar}")
+
+if Zar%2==0:
+    print("Galatasaray Kazandı!")
+
+else:
+    print("Fenerbahçe Kazandı")
